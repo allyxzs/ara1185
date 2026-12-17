@@ -1,0 +1,39 @@
+{
+  "moments": [
+    {
+      "day": "2026-12-07",
+      "type": "call",
+      "minutes": 30,
+      "mood_before": 3,
+      "mood_after": 6
+    },
+    {
+      "day": "2026-12-08",
+      "type": "walk",
+      "minutes": 45,
+      "mood_before": 4,
+      "mood_after": 6
+    },
+    {
+      "day": "2026-12-09",
+      "type": "message",
+      "minutes": 10,
+      "mood_before": 4,
+      "mood_after": 5
+    },
+    {
+      "day": "2026-12-10",
+      "type": "group",
+      "minutes": 60,
+      "mood_before": 5,
+      "mood_after": 7
+    },
+    {
+      "day": "2026-12-11",
+      "type": "call",
+      "minutes": 40,
+      "mood_before": 5,
+      "mood_after": 7
+    }
+  ]
+}
